@@ -1,0 +1,5 @@
+group,stays,readmit_rate,mean_predicted,roc_auc,flagged,readmissions_caught
+race: AfricanAmerican,3758,0.108,0.114,0.67,0.213,0.405
+race: Caucasian,14826,0.117,0.115,0.668,0.202,0.384
+gender: Female,10531,0.115,0.113,0.667,0.197,0.367
+gender: Male,9336,0.113,0.115,0.676,0.203,0.404

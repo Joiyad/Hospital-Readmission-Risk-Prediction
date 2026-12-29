@@ -1,0 +1,115 @@
+{
+  "raw_rows": 101766,
+  "rows": 99340,
+  "patients": 69987,
+  "base_rate": 0.1138916851218039,
+  "sizes": {
+    "train": 59606,
+    "val": 19867,
+    "test": 19867
+  },
+  "xgb_best": {
+    "max_depth": 7,
+    "n_estimators": 250
+  },
+  "validation": {
+    "Logistic Regression": {
+      "roc_auc": 0.6686379386934677,
+      "pr_auc": 0.216264865769585,
+      "capture_top20": 0.3819628647214854,
+      "brier": 0.09677395096199125,
+      "mean_pred": 0.11298805206600392
+    },
+    "Random Forest": {
+      "roc_auc": 0.6768733563002433,
+      "pr_auc": 0.22758761400711294,
+      "capture_top20": 0.39080459770114945,
+      "brier": 0.09609322353614969,
+      "mean_pred": 0.11258274510330614
+    },
+    "XGBoost": {
+      "roc_auc": 0.6800119706166186,
+      "pr_auc": 0.22988810987822972,
+      "capture_top20": 0.3947833775419982,
+      "brier": 0.09585430473089218,
+      "mean_pred": 0.11217904835939407
+    },
+    "XGBoost (class-weighted)": {
+      "roc_auc": 0.6793700095749866,
+      "pr_auc": 0.22973718808698734,
+      "capture_top20": 0.3974358974358974,
+      "brier": 0.20835831761360168,
+      "mean_pred": 0.44144389033317566
+    }
+  },
+  "chosen": "XGBoost",
+  "test": {
+    "Logistic Regression": {
+      "roc_auc": 0.6593679046751817,
+      "pr_auc": 0.2146120316639735,
+      "capture_top20": 0.3672116659301812,
+      "brier": 0.09689750748477725,
+      "mean_pred": 0.11422444845225463
+    },
+    "Random Forest": {
+      "roc_auc": 0.6688679399682493,
+      "pr_auc": 0.2248439194778387,
+      "capture_top20": 0.38267786124613345,
+      "brier": 0.09630162022252138,
+      "mean_pred": 0.11436057152303446
+    },
+    "XGBoost": {
+      "roc_auc": 0.6713084329948311,
+      "pr_auc": 0.22872012980880363,
+      "capture_top20": 0.38444542642509943,
+      "brier": 0.09600682556629181,
+      "mean_pred": 0.11380448192358017
+    },
+    "XGBoost (class-weighted)": {
+      "roc_auc": 0.6707371170513912,
+      "pr_auc": 0.22809439283343347,
+      "capture_top20": 0.3791427308882015,
+      "brier": 0.21317054331302643,
+      "mean_pred": 0.4472598731517792
+    }
+  },
+  "simple_rule": {
+    "roc_auc": 0.60922876815748,
+    "capture_top20": 0.3424657534246575
+  },
+  "ci": {
+    "roc_auc": [
+      0.6586582607546457,
+      0.6844644192038976
+    ],
+    "capture_top20": [
+      0.3639066563756757,
+      0.40509676858594246
+    ],
+    "capture_gain_vs_rule": [
+      0.025839831795165306,
+      0.05733806307597821
+    ]
+  },
+  "flagged": {
+    "n": 3973,
+    "readmitted": 870,
+    "total_readmitted": 2263,
+    "rate_flagged": 0.21897810218978103,
+    "rate_rest": 0.08764313577450611
+  },
+  "top_shap": {
+    "number_inpatient": 0.2865999937057495,
+    "discharge_to": 0.21040000021457672,
+    "age_mid": 0.05829999968409538,
+    "primary_diagnosis": 0.055799998342990875,
+    "has_diabetes_complication": 0.05350000038743019,
+    "number_diagnoses": 0.045099999755620956,
+    "num_lab_procedures": 0.044199999421834946,
+    "n_diabetes_meds": 0.04399999976158142,
+    "time_in_hospital": 0.042500000447034836,
+    "number_emergency": 0.042100001126527786
+  },
+  "random_row_split_auc": 0.6792771284301791,
+  "random_row_split_shared_stays": 0.41498892691765654
+}
