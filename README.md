@@ -10,7 +10,7 @@ I treated this as a ranking problem. Each hospital stay gets a risk score, the s
  
 **Data.** The UCI Diabetes dataset has 101,766 hospital stays from 130 US hospitals between 1999 and 2008. One row is one stay, so a patient can appear more than once.
  
-**Who is included.** I removed 2,423 stays that ended in death or hospice care, since a follow-up call doesn't apply to them. That left 99,340 stays from 69,987 patients.
+**Who is included.** I removed 2,423 stays that ended in death or hospice care, since a follow-up call doesn't apply to them. That left 99,343 stays from 69,987 patients.
  
 **Target.** 1 if the patient was readmitted within 30 days, 0 otherwise. 11.4% of stays are a 1.
  
